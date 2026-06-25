@@ -1,0 +1,97 @@
+/* Full Page Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.container {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.container h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.container h3 {
+  color: #555;
+  margin-top: 25px;
+}
+
+/* Input Box */
+input {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #6c63ff;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Submit Button */
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5548e5;
+  transform: scale(1.05);
+}
+
+/* Todo Items */
+.container div {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Task Text */
+span {
+  flex: 1;
+  text-align: left;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Edit Button */
+.container div button:first-of-type {
+  background: #28a745;
+}
+
+.container div button:first-of-type:hover {
+  background: #218838;
+}
+
+/* Delete Button */
+.container div button:last-of-type {
+  background: #dc3545;
+}
+
+.container div button:last-of-type:hover {
+  background: #c82333;
+}
